@@ -8,11 +8,11 @@ Take photos of your clothes. Smart Wardrobe finds each garment, labels it (categ
 
 ## Approach
 
-- **Own models.** Every step (detection, attributes, catalog image, compatibility, ranking, try-on) is a model I train, evaluate and serve. Hosted APIs and zero-shot models are only baselines to beat on a golden test set.
+- **Self-hosted models.** Smart Wardrobe evaluates its models against hosted and zero-shot baselines on a held-out golden set.
 - **Privacy by design.** Photos stay on self-hosted models. Consent, encryption and deletion are built in from the start.
 - **No agent where none is needed.** Core features are fixed pipelines behind plain endpoints. An LLM with tool calling is used only for the stylist chat.
 
-Full reasoning in [docs/ROADMAP.md](docs/ROADMAP.md).
+See the [project roadmap](docs/ROADMAP.md) for planned features and evaluation metrics.
 
 ## Architecture
 
