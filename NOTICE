@@ -4,5 +4,14 @@ Copyright 2026 Devasenan Murugan
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
 Third-party datasets, pretrained weights and libraries used by this project
-are not covered by this license and remain under their own terms. They are
-listed in docs/decisions.md.
+are not covered by this license and remain under their own terms:
+
+- Fashionpedia (https://github.com/cvdfoundation/fashionpedia): annotations
+  CC BY 4.0; images are from Flickr, each under its own license.
+- Grigorev clothing dataset (https://github.com/alexeygrigorev/clothing-dataset):
+  CC0-1.0.
+- Ultralytics and its YOLO-World checkpoints (https://github.com/ultralytics/ultralytics):
+  AGPL-3.0; checkpoints have separate licensing terms.
+- Ultralytics CLIP fork (https://github.com/ultralytics/CLIP): AGPL-3.0.
+- SAM 2 (https://github.com/facebookresearch/sam2): Apache-2.0.
+- FashionCLIP (https://huggingface.co/patrickjohncyh/fashion-clip): MIT.

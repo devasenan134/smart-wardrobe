@@ -44,22 +44,19 @@ The backend and the ML only meet in [`services/api/app/ml/contract.py`](services
 | 5 | Stylist chat | task success on scripted eval | planned |
 | 6 | Virtual try-on | human eval, FID/KID | planned |
 
-Phase 1 notes: [docs/phase1-garment-understanding.md](docs/phase1-garment-understanding.md).
-
 ## Layout
 
 | Path | What |
 |---|---|
 | `ml/` | Taxonomy and dataset configs, loaders, notebooks, training, evaluation |
 | `services/api/` | Backend (FastAPI, SQLModel) |
-| `docs/` | Roadmap, phase notes, decisions and dataset licenses |
+| `docs/` | Roadmap |
 
 ## Quick start
 
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git config core.hooksPath .githooks
 cd services/api && uv run uvicorn app.main:app --reload   # http://localhost:8000/docs
 uv run pytest
 ```
@@ -68,4 +65,4 @@ Set `WARDROBE_ANALYZER=http` to use the real model service instead of the stub. 
 
 ## License
 
-Code is [Apache 2.0](LICENSE). Datasets and pretrained weights keep their own licenses, logged in [docs/decisions.md](docs/decisions.md).
+Code is [Apache 2.0](LICENSE). Datasets and pretrained weights keep their own licenses, listed in [NOTICE](NOTICE).

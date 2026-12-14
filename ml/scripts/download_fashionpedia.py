@@ -12,7 +12,7 @@ resume from the .part file.
 
 Source: https://github.com/cvdfoundation/fashionpedia
 License: annotations CC BY 4.0; images are Flickr, each with its own license
-(see docs/decisions.md).
+(see NOTICE).
 """
 
 import argparse

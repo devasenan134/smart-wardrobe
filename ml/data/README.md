@@ -1,2 +1,2 @@
-Datasets live here and are not committed. Each one is logged in docs/decisions.md with its source, version/date and license.
+Datasets live here and are not committed. Each one is listed in NOTICE with its source and license.
 
