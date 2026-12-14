@@ -8,6 +8,7 @@ ml/data/*
 !ml/data/README.md
 
 ml/experiments/runs/
+ml/weights/
 mlruns/
 wandb/
 

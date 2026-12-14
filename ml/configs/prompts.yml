@@ -1,0 +1,23 @@
+version: 1
+detector:
+  shirt: [shirt, blouse]
+  top: [t-shirt, tank top, sweater, cardigan, hoodie, sweatshirt]
+  skirt: [skirt]
+  pants: [pants, jeans, shorts, leggings]
+  shoes: [shoe, boot, sandal]
+  accessory: [belt, sock, glasses, hat, tie, glove, watch, scarf]
+  dress: [dress, jumpsuit]
+  outerwear: [jacket, coat, vest, blazer, cape]
+  bag: [bag, wallet]
+attribute_template: "a photo of a {value} {category}"
+attribute_templates:
+  sleeve_length: "a photo of a {category} with {value} sleeves"
+  length: "a photo of a {value} length {category}"
+  waist_rise: "a photo of {value} rise {category}"
+  neckline: "a photo of a {category} with a {value} neckline"
+  fit: "a photo of a {value} fit {category}"
+  formality: "a photo of {value} clothing"
+  warmth: "a photo of {value} clothing"
+value_text:
+  formality: {1: gym or lounge, 2: casual, 3: smart casual, 4: business, 5: formal evening}
+  warmth: {1: hot weather, 2: warm weather, 3: mild weather, 4: cold weather, 5: winter}

@@ -1,0 +1,842 @@
+{
+  "date": "2026-11-14",
+  "dataset": "Fashionpedia validation, seeded 100-image development sample",
+  "golden_set_evaluated": false,
+  "manifest": {
+    "status": "complete",
+    "arguments": {
+      "annotations": "data/fashionpedia/annotations/instances_attributes_val2020.json",
+      "images": "data/fashionpedia/images/test",
+      "output": "experiments/runs/zero-shot-fashionpedia-val-100-v3",
+      "fashionpedia": true,
+      "limit": 100,
+      "seed": 42,
+      "device": "cpu",
+      "confidence": 0.05,
+      "image_size": 640,
+      "detector": "/Users/devs/Documents/code/smart-wardrobe/ml/weights/yolov8s-worldv2.pt",
+      "segmenter": "/Users/devs/Documents/code/smart-wardrobe/ml/weights/sam2.1_t.pt",
+      "fashion_clip": "patrickjohncyh/fashion-clip"
+    },
+    "taxonomy_version": 1,
+    "image_ids": [
+      10820,
+      9174,
+      15387,
+      13498,
+      12974,
+      11323,
+      10678,
+      20311,
+      10382,
+      18038,
+      9274,
+      9246,
+      10542,
+      12876,
+      13231,
+      19670,
+      9221,
+      20618,
+      12534,
+      18001,
+      12913,
+      18566,
+      15431,
+      8671,
+      11758,
+      18043,
+      16526,
+      11609,
+      12829,
+      16489,
+      10531,
+      17285,
+      10596,
+      16821,
+      16586,
+      15214,
+      9540,
+      18745,
+      20202,
+      11065,
+      17258,
+      10184,
+      20470,
+      15729,
+      16892,
+      12423,
+      9973,
+      9564,
+      13083,
+      15661,
+      10203,
+      10650,
+      18669,
+      16942,
+      11803,
+      17108,
+      16743,
+      12776,
+      15236,
+      10000,
+      11967,
+      20170,
+      11807,
+      18821,
+      17281,
+      15300,
+      20542,
+      12892,
+      16219,
+      9703,
+      13124,
+      16059,
+      17687,
+      15255,
+      9895,
+      12795,
+      16056,
+      12806,
+      19587,
+      17591,
+      18736,
+      11379,
+      15225,
+      13534,
+      20242,
+      15185,
+      18183,
+      17655,
+      16896,
+      11306,
+      19771,
+      19461,
+      10512,
+      9575,
+      10795,
+      11532,
+      11761,
+      9845,
+      17378,
+      17313
+    ],
+    "input_sha256": {
+      "data/fashionpedia/annotations/instances_attributes_val2020.json": "f831f415edad12d52acde8b138fe7ebd1592b57bf0dcd6a3b63ba8cabd208223",
+      "/Users/devs/Documents/code/smart-wardrobe/ml/configs/taxonomy.yaml": "78b1b1ff025c0e873227500508288f61a4beac031a02f2bbd167034d6dbf26ac",
+      "/Users/devs/Documents/code/smart-wardrobe/ml/configs/prompts.yml": "9d8fd17e9d0c346d11fd20d87755dfd60d77b92359c4113d62866cd5d42d6082",
+      "/Users/devs/Documents/code/smart-wardrobe/ml/configs/fashionpedia_map.yaml": "69a0487727ae2fce1994018c092489848d6eb6e316b97306a79cf276818cfec0"
+    },
+    "code_sha256": {
+      "baselines/zero_shot.py": "278488eb31af24877bdbe8dcd6fa61486142155e2255a411642e5eea143e5fb5",
+      "eval/evaluate.py": "e13e1992ca4eb5704457af814facf21a7d9bce672a76a0cf1e6ea14b5eba5fc9",
+      "src/utils/fashionpedia.py": "32a50eb8b217d3e6835638f9642799f49e2dc5bfc4d11f04c4527fa455c44e0b"
+    },
+    "image_sha256": {
+      "858395fd6b5e8111aaa523922c1d68fb.jpg": "a6d04fe75a3e30d70adbc18257076ee000cb303a4e64668c5ca0d899cfb26786",
+      "70e000fc740fd51671f257453e5d4ef1.jpg": "ddedf1cb663ff0c73106def8da83e19b9b38ab30ac66b671138d866602f774e9",
+      "3eb7a0ff606c78fe102f35a98f08573c.jpg": "5d4389903cb142b93a2c0da4aca026f56ec4bdd274a09f7458ccc2bab2a4b92f",
+      "35a40d006d7f633f12d86624236cf272.jpg": "07d3fbcae4d1ec29529c77db4caaf55b0b7c12bcbc6ca5dba4cdaaa31d5d95c2",
+      "c7a1f147b628ca3258b1db974424454b.jpg": "2c1776c1dc9aef922e0816c62e605ecdc7652052759dc14578c692ef895f093c",
+      "8552ba7fcd321cb2677612ae5cab94c3.jpg": "77d4256346dae5ac4b09f96e0ce86b5f04197c872ff710b31c0cd5839332951d",
+      "4a218fbe91f6d17267cdbb255d4d8900.jpg": "394b69d3280264839bfbb45b210e73dc9190b1bd1ef24ecb00117b18c3c4c93b",
+      "6f19aee196965eac33ddd9bda38a68e7.jpg": "5b338bcf443c34546bae841f2d84663efac6f5db197add023083184765e6a6c1",
+      "6beae9033a9244991b99ac04347ba917.jpg": "b93cb3ffd8df362a48cf95cce274d26e59d7e24dd9ad802c547e111e044a798a",
+      "5e9bc1602c42a055f7e8626fc23776a8.jpg": "7a0a6305009084b29c4c67d6f634e14728a2e0e9ce7ad2c7518c2eba3a97811f",
+      "9737a08c0d581734111e8d0d60a8d6ec.jpg": "15ad947eea678c152e7b0bc129ff73adbf649397f0cc7fd2dc4d42bd96591864",
+      "81bff1603220ce6e7c218913df9cb8f9.jpg": "2bd826ef2cd611d5be43586d42c6781db8bb641b5c1e97cfe21f78959251b80e",
+      "caa7c7b751d4acf2ef5a8aaf1896d3f0.jpg": "fc51051db41a2b995b3b68d2feaffa440e83ece8ced40477559eb2a88ec45d1e",
+      "ac257ddc35bb18760df07544ca327129.jpg": "d5b4901f5be36bbc4984034864c43b0c5b798e46a369b96ce2099ce38bb43bff",
+      "a9718c7da26a2118ce906a8561d79997.jpg": "88127954fab39926a203aadbbd9cd7febe99b8e3931c9d5d2d476907de332d4a",
+      "7fbd864b06b76fda165ca6d60c5cf879.jpg": "ecc92f01be4c43ab34c1fe7d26121c7d664ebef147320aa4212a6b9a1172a02e",
+      "59e06fb924b0f433d0aed18b3469beec.jpg": "d8f7b09bbeb0e304d77c2b5c4f423bd263895490b6d3fcc921f87beffe62349d",
+      "3c9135567d29729161aa465507e5efad.jpg": "0982744b070010eaca1a0437dd7fa3113cd712c20661b410774d76cf6b24105f",
+      "6129a289fa99fd43988c56cf0271e345.jpg": "806d59b5b130473143c06a235f35443dc0b26813c6c7eb3e55b34f204db8cb46",
+      "7364f45820e10eb53b3b6827c2b08516.jpg": "33f416161e57089e8d797a21c3793ff4cf7797f6641744f8af9e034748af8049",
+      "d2c69d175a69a01fe09597583fa740a3.jpg": "0dce25ff69c6c23f6c9aaca9a4ef991b81d0f7e63948fe6faee52436c1b4e230",
+      "7802244651c1fd5b38a364dddc367f7c.jpg": "99a4fed7aed6cc788764c786c87977f00f88a12e3d7647db2be27ef1b7595e97",
+      "4e989be425f62825e162da25987cd683.jpg": "960765b4ce900a980419e98679c8d672d42e71e9f73036fd3daff73741bb54f2",
+      "c8183194c22ace7c7bbe6f224ea525bb.jpg": "c3350a7a2d8f0919d8088bbd5dea2c6e035853594fbbd3768844887b4f71eb63",
+      "b226932f31c134c6312e848a0c67037b.jpg": "710c3e5fd40c1e2ede95faf6e2b7ca121697cd00475a6b7e32ab185f931f5d4d",
+      "d96606ae95730d706916c376ede63c28.jpg": "931df90ee56b48f370d45f59871c43c08cce66a0f80b855dc2d8aa7b2fa501d5",
+      "eb5165caf84a1a737f36bfa47a06c053.jpg": "2f26cab4373c88fb11bcdb6b5383bc5454cbf458cfd726a801bb20479a067d2f",
+      "8d81e4ca92e63119e1ed5dacdddc0430.jpg": "273ef08976d40d5ccddb1d577ba9d66b68294f0d4f263e88863432bf549a8c60",
+      "18b2f32e876170304b2b6860ae127ba5.jpg": "80d7ffb8e813582411bfc454c5b5562736bc2b249adaf68aff91ba2233b44630",
+      "3e57b446b927f69e56d46f3e5db68b37.jpg": "09c415f2786e290a31d752b055d37219b930134c3fc65eef63bb1f0cdfec6d64",
+      "33cfdcbd48019b09e36a78c428bbae1d.jpg": "2f60ebbd03f1ae1151ab4643cccc3b05cda61a457853c1ad83ca6c9f07ceeff3",
+      "f8e06447cc09b99b019e6115ac68d633.jpg": "846a00760766467511a71ff468644a1ebf07f6b704adaf041f75587334bf62b3",
+      "05df3749007ec999df0176b9db7c23e3.jpg": "a87646c3f78061f5cd7dca7101b0464dba3448fbea07fb77e323c9aab5f11733",
+      "44a33562cc61058bfadb2164c829156b.jpg": "a9397f68cc4a33d09b852c6298dc3a462419473f92561326a2761abea22625f3",
+      "dbf96873bc9183c44f618edc3771dfb4.jpg": "7a5273c291dd8ac9ef9d551b69e0e4145c0adfcb671b9c618bbeb49b9b1aac8b",
+      "9466c1ebff0cc438549ceae3e46a14f5.jpg": "1bdf0ebb024d9cec02e565ab3b176bb13cc7b6ffe7a2238091e50f2464cafa6b",
+      "a2d2041ec86da596439a8fd74575ce0b.jpg": "801f9374366bfe5e8045b9a9cba9a898d13da4c79641d639b69fdc7083ab9b58",
+      "73d2b7e13c0b34f9d0572b57ea56be63.jpg": "8895887797491d48573533c75567ece0e0bc07f45fb852a6f20b43dfb62635bc",
+      "d94ce4e0c5ce05803cf589dbcfa81d15.jpg": "f2be6ce01b37e02297bdbf7aeb9cf79efd3c37cf409e52884f199e66a3419264",
+      "5c4ce383d7586b7babf9dc6ab79907bb.jpg": "1b80acf7186ed53db5cc3ff2401ae0a464cc37e3fffb38b37df516af69edefb1",
+      "ac251d77cc42ec66b128c80048e10bef.jpg": "97cb6d5a3362514368e8528437cab35965d73783c4f1c37eed2d9562badb46f6",
+      "05df29d770955d6fe8d7873982aba082.jpg": "96f70a4f6d4f404516f5bae09ecc997e35ece339cb4576f8db37782d039df0ba",
+      "0d5d5e00e589fe5641b919179794994b.jpg": "f26638dc98dadc1a8b641855f802ea0a414c362ac24fa267c32556c614a95464",
+      "3a87ce99efb87686869fdb390cc5ef0c.jpg": "73b15a25da7127a5876ae2b0361308e1c4584baeba18a352db506aac8deebdb1",
+      "992c89a774b9f246db9ab54865273b26.jpg": "a897c3b281d0411d614e2cf33f3f7ac861a8b72fafc7113b58fa3640693ae6d7",
+      "a07d21ff7436ded273fe71af64d05baf.jpg": "1f0c3403d24388d05dea647132f020a2bb1b77c3dff482beec3b35330d298dc1",
+      "7064070549ca197a6bbf5be963dd3550.jpg": "a567fdeb4bc9939096d78a8460cfb7f9e0ce230107ea165f8fb078755ecc3004",
+      "78f6d9e1d5339d5215b73d37a52c2837.jpg": "9b9ea1db588bf4a374969166fe9dbbc0e08bb2ffe1ec4af8c737f084910dceb9",
+      "25e92d53394ac92b6b9edbbfe7cb0e1e.jpg": "1b8999c62924bbab4dc4e38ffda72f4b23d34e953798b7c85b13cbdb868368f9",
+      "0c6cf79ffbf7f14a266d0f0f21219447.jpg": "33d8e24021f4a8a029c2bc990338c65192fd5b76481e39d157eba7470f49e502",
+      "58dab92d28967d705851b30cae50faa0.jpg": "44d960b8d699de0ba009e7b0c7525426bdaa12a65388dc8f2700d7ed4141d8d5",
+      "24de14c8095366da2ad9da3d0f8f827c.jpg": "a7223ed5fb9ed599b216f5500ae7f18d09e5994f086bde0ccbd447272149fa20",
+      "6205f4229badeebe2a4108454210809f.jpg": "fd147b57b1d7471bfc66e6b793c01975bc54c59c5de5924c79fc1743decf272f",
+      "545342e1ff1fbecc6cf069bd3ebf7e1a.jpg": "b5fc5d673be102096326d672a840275612926d5dc834588055b49d8a3325f498",
+      "c9946804239bdb74aa23c4a56445b9a8.jpg": "849305e139016320260c1c7be3eae09cf8a1a55474c7cf857bbdbe457776fd7e",
+      "63428001d1dead4d5afcbabfc9777c67.jpg": "54a6145453b3ea1a504d147840e46fede9354cb9cf413d20340a2811b802f948",
+      "dd5a9faddbee8afb6adc6c741da8c914.jpg": "1e971eddc0a3a85c4b2327761dbf6efee4d0ed9dd8855c62286600555df5f833",
+      "9ad95d2490271aec9728b86fee44ccfc.jpg": "32082ec7894085f277ee10db80d2547859614d6969fa406fa7015e1ef0f89886",
+      "c0516e19209daa9918403bf876011f1a.jpg": "a9d95387e80bd50663c6f0ebef8a7a1e571b75dd9f15b5b02b3cb06931898643",
+      "5a45019f91a09b34caad0730b77f281d.jpg": "cef1bfe11fb97442058ab2039b39fd6792da18136e26b30d46f3777939d11176",
+      "cdd175f26ac87c01ec64fb2f02268654.jpg": "a9c2fff42a0fe64a3776c9fd101502a972a53281e9e5990e97c0356b13ca0b84",
+      "cf9ee579dfff83db95d3ad350557245a.jpg": "4ec11d04678a90fcd519719a443e8f3d2b6644d02c3e4c0473e59233b8a83026",
+      "d15a9ee27ee2180fee5ba2447d6c7939.jpg": "2643a086447967e5eca616b5fbaa516654cf76b9d32f8bc34932dbc8859842c7",
+      "50ebf72d1294ac64c8ff95ba81d05be7.jpg": "583c95549c1c609ca3ad1202c331bf137642973f11caccd7e2c137743978b2c6",
+      "1bfa6210a0974e1218e74f6c7d8258ca.jpg": "104b657f78147f2b3db459dcdc421e1236334eb56355c51a92dc9f24a987f91f",
+      "9edbd54a4c03d778b681d78f52a98fb2.jpg": "4897fb038caa353f05468668e69875e5c04e04de7e4ba49bc1d6bb12b6a2e86e",
+      "fb24ea2a89e0ec6dc4b093ccbb2fc743.jpg": "a0f5391cab8f66b6ae9ffa239f1f94fa612f6f7c8da7a0ea48a5fe188f4ae88c",
+      "d3cf66e85e45aede8542d3c0d419b6ac.jpg": "9a4b76f1e742c4e22a92a7d5df07e26138d6b007faf52226313e9fa6b30d3597",
+      "a60133a38ac550ddd48b3d25965d2c80.jpg": "af46c11f23b2c485130478336fda94ca3efe17113ea5bd048884a7c64d7f3cea",
+      "a6f3960744c8db184ecb0f6112b7988e.jpg": "d7e7c2b8d210545c6dbac490c1c84dcb2d4cfca2cee44d2a68b94a2957b97eb2",
+      "f9ee0a82d9419eaa76ead995add92565.jpg": "3f222c5162fd39b57e3cfc029a3d8004b55022509b01daf512ad8db7692249df",
+      "df9a2621439cbb8c39ed47a9072864c4.jpg": "73c030bdb8a9c620102ece316f215662ef42eb422935a8691fe8fd6d5666d5f8",
+      "3a8a2d38d8e3d16b2ca9dff94be6e9ed.jpg": "729f85f5757f06cdfb0c7e25d041160f7454d43cced0f8eacd7edb3c741e42d4",
+      "035b280e6bfd861226dbd2d1c8f89873.jpg": "6f36042706cabd1e055a60efbbaecdde1922c502210412a6281090695aa420dc",
+      "fa6fe8a772afec21850eaf4cf5fc72fd.jpg": "1934f1e03cdc21a7b1ff3d5d5455f1c2b27272511cd41c27cd5592cadd500e9f",
+      "8b95a6d4b56beeee01e7f74c76352b18.jpg": "2135783482347bb1d3f0da9b3e0e8fd81ff40d4e67fde782811b24a8f72618d9",
+      "e772cd6c7cfa25d259f5979012dcf71d.jpg": "7a04bd69c88ce362f296f9fdbbe546be750d99f514e4d4a4987ff4fe7a2374fe",
+      "410cd8277df1be20360c734a7b0ebe01.jpg": "de0fe34125400cc06c366f533394a29d514dbd6a18e3ffc2232ebb950043ac04",
+      "0349e23c22d9ab9a482ac3d38ec315d5.jpg": "1525b8f268115f3c056358cae9aeef97ed417d23d34fbc8ba647a067d30c1c16",
+      "f94d9c70da577d48906186b22cf7133d.jpg": "a180a1275f68ad1432556e4ec2415f7975298bd24a71ca0e2cab7cd33f960fcc",
+      "47c2e3e2ff0bfcacd0b42339314862d3.jpg": "809588e1a5f33dd125821af573f794915d01f8d1cb0b23f24fd537715ffcbd43",
+      "0094940c58c343b742f48ae26eb5e9fa.jpg": "fff009679bef54ff4fb71b3541fa36690cae777ceaca888d7d955f2e6756924d",
+      "0544acba02e8776a56fde74f83633c21.jpg": "6ec24ef975d276399bb29344de12b5a2fdf07f0712d67fd2e4793f8bebaf404b",
+      "3b3fc92c529527b7c1dbe7d45c281beb.jpg": "134b78cf083b08e6fe6ea68467ec24a6b4e7ecef9914c1dbcab64a9b534e4fc8",
+      "2aa229d7589a06e59c4eb1f05162f9ab.jpg": "d23c76dd7ef98b726c4e64a4b772b2940efd24a9cd9000b3147e4dcc85d48c4c",
+      "dad3059af72872890ea3be6112567861.jpg": "e2f653501cce8bc130da4465d8455ebd233be567126600ea213510f9bbb378c8",
+      "de699dedf1aade91f713ea59f187f74f.jpg": "3968e022d821afb7b1b12b3a7d97c922598fff35321ec936d60a0da1837b30dd",
+      "016247873d36ee0ea830a3827107d52c.jpg": "42678173a4b8655cd5f09dba82de9eb82e28ce88071c35da045693d33e8578c3",
+      "0617757485dad98ded988c6e101c8bf2.jpg": "b107ee86ff4771593bdffc47ea13198683f9de7ba4bf400e8ffc3276ee17542e",
+      "c691539200cdb7a04b1e993d7baa10f4.jpg": "8d46d819be841740e76868f02aaf3cd40b6e32b3835fcb294294d957d4782154",
+      "fd5e95a00bcee9d241c1bca1bf4c16c0.jpg": "17c4ac99a2c2093eb6a79339202e2de370ba63f73ecb0cd093c880fb09dad479",
+      "3023783645f6b5b3ddd20648231f85aa.jpg": "c9795060812a7fc9e4eef63d9b941112ade63244f4503f0e4671556700754186",
+      "e2da13e8901b9733a8af384bf519762c.jpg": "e4b04b774d2edeeaf66dd1422ff0e1a53222a767c3544d7d75c25ef58c19dd3d",
+      "609b9fc370f7c98fbb6a41baf72664a1.jpg": "5fe37e7f758aecc7fc69179a0089b741a51319c33deb82255f708a0d56fbe891",
+      "35eb7f5fb76a9ed5aec684be53761cff.jpg": "9f7c54f27a6cb0ce66af640956482b76ec8c52a57f19500f8b0ad44078193973",
+      "3745efe8958e34ca0e5dbab9362a68da.jpg": "95c7c33e7f8c9635314844ad7307d7b05bb07158310d6d87e4b3e59fb4444d3d",
+      "a37683e24561b78d8104637789731339.jpg": "bf47b8a2764279e840923bd88b2672eb9a7300f1346392b442942741033f13ca",
+      "1a2e249b43d0234652e1e1afe9fcef61.jpg": "526e4eaf7d0a55b49676886f4fceaf0c0cf9f8fb62538718dd00a084d45e21f2",
+      "53f850b18b5101f28b6a279bcd546161.jpg": "57069a870335b96455d7d1136e3fcc8996e088765cb8b3760a07bb82a643eae1",
+      "a3f881917b1e3e8875dfe97f9ae98bee.jpg": "6c1faa6f3fa57132543f18769fc7a0b3fed698f76adb25a074aa5d6cd28c66d5"
+    },
+    "versions": {
+      "torch": "2.14.0",
+      "ultralytics": "8.4.165",
+      "transformers": "4.57.6",
+      "pycocotools": "2.0.11"
+    },
+    "initialization_seconds": 6.470243874937296,
+    "weight_sha256": {
+      "/Users/devs/Documents/code/smart-wardrobe/ml/weights/yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+      "/Users/devs/Documents/code/smart-wardrobe/ml/weights/sam2.1_t.pt": "3c1e81ca9b037dd39d70a014ddb9a813d6c4c4e12555420db7eaff31689bd4e3",
+      "/Users/devs/Documents/code/smart-wardrobe/ml/weights/clip/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+    },
+    "fashion_clip_revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7"
+  },
+  "metrics": {
+    "images": 100,
+    "garments": 404,
+    "predictions": 997,
+    "bbox": {
+      "map50_95": 0.2533227376521912,
+      "map50": 0.364738925657598,
+      "per_class_map50_95": {
+        "shirt": 0.08712871287128712,
+        "top": 0.30523269871208814,
+        "skirt": 0.18324546740388323,
+        "pants": 0.3259017514724159,
+        "shoes": 0.33944714760837863,
+        "accessory": 0.19233349351985746,
+        "dress": 0.4493558198985001,
+        "outerwear": 0.16964285714285715,
+        "bag": 0.22761669024045258
+      }
+    },
+    "segm": {
+      "map50_95": 0.2611771272691752,
+      "map50": 0.35353654107641824,
+      "per_class_map50_95": {
+        "shirt": 0.08712871287128712,
+        "top": 0.2690492070312322,
+        "skirt": 0.19304937636620806,
+        "pants": 0.38400760142072093,
+        "shoes": 0.28321048821847133,
+        "accessory": 0.1866863072725289,
+        "dress": 0.4929285029680797,
+        "outerwear": 0.14731326841475356,
+        "bag": 0.30722068085929477
+      }
+    },
+    "attributes": {
+      "subtype": {
+        "macro_f1": 0.2391704471261332,
+        "labelled_garments": 373,
+        "predicted_fraction": 0.6058981233243967,
+        "per_value": {
+          "bag": {
+            "f1": 0.48,
+            "support": 19
+          },
+          "belt": {
+            "f1": 0.3076923076923077,
+            "support": 7
+          },
+          "biker_jacket": {
+            "f1": 0.5,
+            "support": 3
+          },
+          "blazer": {
+            "f1": 0.2,
+            "support": 8
+          },
+          "camisole": {
+            "f1": 0.2857142857142857,
+            "support": 1
+          },
+          "canvas_shoe": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "cape": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "capri": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "cardigan": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "coat": {
+            "f1": 0.25,
+            "support": 7
+          },
+          "crop_top": {
+            "f1": 0.3333333333333333,
+            "support": 3
+          },
+          "denim_jacket": {
+            "f1": 0.6666666666666666,
+            "support": 4
+          },
+          "dress": {
+            "f1": 0.5660377358490566,
+            "support": 35
+          },
+          "formal_shoes": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "full_skirt": {
+            "f1": 0.0,
+            "support": 3
+          },
+          "glasses": {
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "glove": {
+            "f1": 0.0,
+            "support": 3
+          },
+          "gown": {
+            "f1": 0.42857142857142855,
+            "support": 8
+          },
+          "hair_accessory": {
+            "f1": 0.18181818181818182,
+            "support": 8
+          },
+          "hat": {
+            "f1": 0.7692307692307693,
+            "support": 8
+          },
+          "hoodie": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "jacket": {
+            "f1": 0.0,
+            "support": 4
+          },
+          "jeans": {
+            "f1": 0.8571428571428571,
+            "support": 8
+          },
+          "joggers": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "jumpsuit": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "leggings": {
+            "f1": 0.875,
+            "support": 8
+          },
+          "lounge_shorts": {
+            "f1": 0.0,
+            "support": 2
+          },
+          "parka": {
+            "f1": 0.6666666666666666,
+            "support": 2
+          },
+          "pencil_skirt": {
+            "f1": 0.2857142857142857,
+            "support": 6
+          },
+          "puffer": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "scarf": {
+            "f1": 0.0,
+            "support": 2
+          },
+          "shoe": {
+            "f1": 0.7488151658767772,
+            "support": 132
+          },
+          "shorts": {
+            "f1": 0.2,
+            "support": 9
+          },
+          "skirt": {
+            "f1": 0.2222222222222222,
+            "support": 2
+          },
+          "sneakers": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "sock": {
+            "f1": 0.16666666666666666,
+            "support": 11
+          },
+          "sundress": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "sweater": {
+            "f1": 1.0,
+            "support": 4
+          },
+          "sweater_dress": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "t-shirt": {
+            "f1": 0.3333333333333333,
+            "support": 15
+          },
+          "tank_top": {
+            "f1": 0.0,
+            "support": 6
+          },
+          "tights": {
+            "f1": 0.0,
+            "support": 18
+          },
+          "track_jacket": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "trousers": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "tuxedo_pants": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "vest": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "wallet": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "watch": {
+            "f1": 0.2222222222222222,
+            "support": 8
+          }
+        }
+      },
+      "pattern": {
+        "macro_f1": 0.22917738893122114,
+        "labelled_garments": 169,
+        "predicted_fraction": 0.650887573964497,
+        "per_value": {
+          "abstract": {
+            "f1": 0.0,
+            "support": 5
+          },
+          "animal_print": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "camouflage": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "checked": {
+            "f1": 0.7272727272727273,
+            "support": 6
+          },
+          "floral": {
+            "f1": 0.6,
+            "support": 6
+          },
+          "graphic": {
+            "f1": 0.10526315789473684,
+            "support": 4
+          },
+          "other": {
+            "f1": 0.04878048780487805,
+            "support": 1
+          },
+          "polka_dot": {
+            "f1": 0.0,
+            "support": 2
+          },
+          "solid": {
+            "f1": 0.1437908496732026,
+            "support": 141
+          },
+          "striped": {
+            "f1": 0.6666666666666666,
+            "support": 2
+          }
+        }
+      },
+      "neckline": {
+        "macro_f1": 0.10809720582447856,
+        "labelled_garments": 78,
+        "predicted_fraction": 0.7948717948717948,
+        "per_value": {
+          "boat": {
+            "f1": 0.14285714285714285,
+            "support": 12
+          },
+          "halter": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "high": {
+            "f1": 0.0,
+            "support": 5
+          },
+          "off_shoulder": {
+            "f1": 0.0,
+            "support": 3
+          },
+          "one_shoulder": {
+            "f1": 0.125,
+            "support": 1
+          },
+          "other": {
+            "f1": 0.12121212121212122,
+            "support": 4
+          },
+          "round": {
+            "f1": 0.0,
+            "support": 28
+          },
+          "scoop": {
+            "f1": 0.4,
+            "support": 4
+          },
+          "square": {
+            "f1": 0.0,
+            "support": 3
+          },
+          "sweetheart": {
+            "f1": 0.4,
+            "support": 8
+          },
+          "v_neck": {
+            "f1": 0.0,
+            "support": 10
+          }
+        }
+      },
+      "length": {
+        "macro_f1": 0.11457513305636013,
+        "labelled_garments": 138,
+        "predicted_fraction": 0.6594202898550725,
+        "per_value": {
+          "above_hip": {
+            "f1": 0.043478260869565216,
+            "support": 41
+          },
+          "hip": {
+            "f1": 0.11764705882352941,
+            "support": 16
+          },
+          "knee": {
+            "f1": 0.125,
+            "support": 7
+          },
+          "maxi": {
+            "f1": 0.07142857142857142,
+            "support": 25
+          },
+          "midi": {
+            "f1": 0.0,
+            "support": 7
+          },
+          "mini": {
+            "f1": 0.32989690721649484,
+            "support": 42
+          }
+        }
+      },
+      "fit": {
+        "macro_f1": 0.18712962962962962,
+        "labelled_garments": 109,
+        "predicted_fraction": 0.5596330275229358,
+        "per_value": {
+          "baggy": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "loose": {
+            "f1": 0.14814814814814814,
+            "support": 24
+          },
+          "oversized": {
+            "f1": 0.0,
+            "support": 1
+          },
+          "regular": {
+            "f1": 0.1875,
+            "support": 54
+          },
+          "skinny": {
+            "f1": 0.6,
+            "support": 30
+          }
+        }
+      },
+      "sleeve_length": {
+        "macro_f1": 0.24264150943396226,
+        "labelled_garments": 61,
+        "predicted_fraction": 0.6065573770491803,
+        "per_value": {
+          "long": {
+            "f1": 0.49056603773584906,
+            "support": 39
+          },
+          "short": {
+            "f1": 0.48,
+            "support": 19
+          },
+          "sleeveless": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "three_quarter": {
+            "f1": 0.0,
+            "support": 3
+          }
+        }
+      },
+      "silhouette": {
+        "macro_f1": 0.19807376086445858,
+        "labelled_garments": 53,
+        "predicted_fraction": 0.8867924528301887,
+        "per_value": {
+          "a_line": {
+            "f1": 0.26666666666666666,
+            "support": 12
+          },
+          "fit_and_flare": {
+            "f1": 0.0,
+            "support": 6
+          },
+          "flare": {
+            "f1": 0.36363636363636365,
+            "support": 10
+          },
+          "pencil": {
+            "f1": 0.0,
+            "support": 5
+          },
+          "straight": {
+            "f1": 0.5581395348837209,
+            "support": 17
+          },
+          "wide_leg": {
+            "f1": 0.0,
+            "support": 3
+          }
+        }
+      },
+      "waist_rise": {
+        "macro_f1": 0.12857142857142856,
+        "labelled_garments": 27,
+        "predicted_fraction": 0.6296296296296297,
+        "per_value": {
+          "high": {
+            "f1": 0.2857142857142857,
+            "support": 3
+          },
+          "low": {
+            "f1": 0.0,
+            "support": 5
+          },
+          "mid": {
+            "f1": 0.1,
+            "support": 19
+          }
+        }
+      },
+      "material": {
+        "macro_f1": 0.25641025641025644,
+        "labelled_garments": 9,
+        "predicted_fraction": 0.7777777777777778,
+        "per_value": {
+          "denim": {
+            "f1": 0.7692307692307693,
+            "support": 8
+          },
+          "other": {
+            "f1": 0.0,
+            "support": 0
+          },
+          "suede": {
+            "f1": 0.0,
+            "support": 1
+          }
+        }
+      }
+    },
+    "latency_seconds": {
+      "p50": 1.1223291455535218,
+      "p95": 2.0075317498762155,
+      "per_image": [
+        1.9992944998666644,
+        1.12308937497437,
+        1.0004881659988314,
+        1.272621916141361,
+        0.9667613750789315,
+        1.17709591682069,
+        1.8193882079795003,
+        1.5965281671378762,
+        1.247385875089094,
+        1.4296633340418339,
+        1.0695978330913931,
+        0.6625220829155296,
+        1.4118107079993933,
+        1.193284290842712,
+        1.7282094159163535,
+        1.55970458406955,
+        1.5419268750119954,
+        1.0905796671286225,
+        0.9635095421690494,
+        0.9279261669144034,
+        0.9524065000005066,
+        1.3070080000907183,
+        1.1707724160514772,
+        1.1294686251785606,
+        1.1138540420215577,
+        1.337482415838167,
+        0.8881785001140088,
+        0.8132012500427663,
+        0.8993663329165429,
+        0.958879915997386,
+        1.056073124986142,
+        0.7307187081314623,
+        1.399252749979496,
+        1.0555397090502083,
+        1.312891624867916,
+        0.8535973329562694,
+        1.1077005409169942,
+        0.9081707079894841,
+        1.08364133303985,
+        1.1667820420116186,
+        1.178434541914612,
+        0.811636625090614,
+        0.8768680419307202,
+        2.274033041205257,
+        1.2409607919398695,
+        1.2913939580321312,
+        0.8796324590221047,
+        0.8493381668813527,
+        1.3184853750281036,
+        1.1861892500892282,
+        2.1640395000576973,
+        1.3392388750799,
+        0.9184741249773651,
+        1.4594250831287354,
+        1.037201500032097,
+        0.793273167219013,
+        0.833419166970998,
+        1.6382135420572013,
+        1.2089552499819547,
+        1.416761124972254,
+        1.2360482080839574,
+        1.053563249995932,
+        1.4193057909142226,
+        0.8880196250975132,
+        0.7149430830031633,
+        1.032252083066851,
+        1.4677387077827007,
+        1.2330334160942584,
+        1.1203322920482606,
+        1.0750732920132577,
+        2.339877458056435,
+        2.823322790907696,
+        1.8508544589858502,
+        3.469861458055675,
+        1.6795550831593573,
+        0.828314958140254,
+        1.2253215000964701,
+        1.1215689161326736,
+        1.0451421251054853,
+        0.8043076659087092,
+        1.3297493329737335,
+        0.7567366659641266,
+        1.1209734580479562,
+        0.840907417004928,
+        0.9290475419256836,
+        1.470318416133523,
+        1.8245641659013927,
+        1.3216849588789046,
+        0.9470221670344472,
+        0.8447894998826087,
+        0.9113733330741525,
+        0.9604234169237316,
+        1.0993355840910226,
+        1.1084592919796705,
+        1.095043458044529,
+        1.176603291882202,
+        1.9911438750568777,
+        1.8153943750075996,
+        1.267830917146057,
+        1.0748892910778522
+      ],
+      "includes": "detection, masks, crop attributes; excludes model initialization"
+    }
+  }
+}

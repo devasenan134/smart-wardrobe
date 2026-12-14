@@ -1,0 +1,61 @@
+{
+  "run": "zero-shot-golden-candidates-100-v1",
+  "date": "2026-11-14",
+  "evaluation_type": "exploratory_unlabelled_inference",
+  "summary": {
+    "images": 100,
+    "predictions": 226,
+    "images_with_detections": 99,
+    "images_without_detections": 1,
+    "images_with_multiple_detections": 65,
+    "predicted_category_counts": {
+      "accessory": 58,
+      "bag": 55,
+      "outerwear": 50,
+      "shoes": 17,
+      "top": 23,
+      "shirt": 4,
+      "skirt": 5,
+      "dress": 9,
+      "pants": 5
+    },
+    "latency_seconds": {
+      "p50": 0.630172229022719,
+      "p95": 0.9584058582899156,
+      "total_inference": 68.72683691722341
+    },
+    "accuracy": null,
+    "mask_map": null,
+    "attribute_f1": null,
+    "reason": "No verified ground-truth boxes, masks or attributes. Source tags were not used as accuracy labels."
+  },
+  "settings": {
+    "device": "cpu",
+    "confidence": 0.05,
+    "image_size": 640,
+    "sam_confidence": 0.0,
+    "fashion_clip": "patrickjohncyh/fashion-clip",
+    "offline": true
+  },
+  "code_sha256": {
+    "baselines/zero_shot.py": "278488eb31af24877bdbe8dcd6fa61486142155e2255a411642e5eea143e5fb5",
+    "eval/evaluate.py": "e13e1992ca4eb5704457af814facf21a7d9bce672a76a0cf1e6ea14b5eba5fc9"
+  },
+  "config_sha256": {
+    "configs/taxonomy.yaml": "78b1b1ff025c0e873227500508288f61a4beac031a02f2bbd167034d6dbf26ac",
+    "configs/prompts.yml": "9d8fd17e9d0c346d11fd20d87755dfd60d77b92359c4113d62866cd5d42d6082"
+  },
+  "weight_sha256": {
+    "yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "sam2.1_t.pt": "3c1e81ca9b037dd39d70a014ddb9a813d6c4c4e12555420db7eaff31689bd4e3",
+    "clip/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+  },
+  "fashion_clip_revision": "7e3ba62ce16b379a1ab479346b66f192e76f51b7",
+  "candidate_manifest_sha256": "d89a915a092e366e545e9369037f5408b7089b230adad4d93193e85113c57c60",
+  "versions": {
+    "torch": "2.14.0",
+    "ultralytics": "8.4.165",
+    "transformers": "4.57.6",
+    "pycocotools": "2.0.11"
+  }
+}
